@@ -1,3 +1,5 @@
+import type { JSX } from 'react';
+
 export interface HistoryItem {
   command: string;
   output: string | JSX.Element;

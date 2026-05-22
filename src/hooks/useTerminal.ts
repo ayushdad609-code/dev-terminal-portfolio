@@ -1,5 +1,6 @@
 import { useState, useCallback } from 'react';
-import { HistoryItem } from '../types';
+import type { JSX } from 'react';
+import type { HistoryItem } from '../types';
 
 export const useTerminal = () => {
   const [history, setHistory] = useState<HistoryItem[]>([]);

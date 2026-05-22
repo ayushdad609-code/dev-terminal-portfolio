@@ -1,4 +1,4 @@
-import React from 'react';
+import type { JSX } from 'react';
 import { config } from '../config';
 
 export const parseCommand = (command: string): string | JSX.Element => {
