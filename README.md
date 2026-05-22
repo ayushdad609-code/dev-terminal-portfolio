@@ -1,5 +1,7 @@
 # 💻 Hacker Terminal Portfolio Template
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen.svg)](https://ayushdad609-code.github.io/dev-terminal-portfolio/)
+
 A highly customizable, interactive, and lightweight terminal-style portfolio template for developers. Built with **React**, **Vite**, and **TypeScript**.
 
 ![Terminal Preview](https://via.placeholder.com/800x450/0d0d0d/00ff41?text=Terminal+Portfolio+Preview)
@@ -44,15 +46,8 @@ npm run dev
 ## 🌐 Deployment (GitHub Pages)
 
 This template is ready for one-click deployment to GitHub Pages.
-
-1. Install the deployment package: `npm install gh-pages --save-dev`
-2. Update `package.json` with a `"homepage"` field: `"homepage": "https://YOUR_USERNAME.github.io/dev-terminal-portfolio"`
-3. Add these scripts to `package.json`:
-   ```json
-   "predeploy": "npm run build",
-   "deploy": "gh-pages -d dist"
-   ```
-4. Run `npm run deploy`.
+It now includes an automated GitHub Actions workflow (`.github/workflows/deploy.yml`) that automatically builds and deploys to GitHub Pages on every push to the `main` branch!
+Make sure to go to **Settings > Pages** in your GitHub repository and set the source to **GitHub Actions**.
 
 ## 🛠️ Commands
 Visitors can interact with your portfolio using these commands:
@@ -66,7 +61,7 @@ Visitors can interact with your portfolio using these commands:
 - `matrix`: Easter egg 🤫
 
 ## 🤝 Contributing
-Found a bug or have a feature idea? Open an issue or submit a PR!
+Found a bug or have a feature idea? Open an issue or submit a PR! See `CONTRIBUTING.md` for more details.
 
 ## ⭐️ Support
 If you like this template, please give it a star! It helps more developers discover it.
